@@ -2,7 +2,7 @@
 
 You can obtain a key provider like this : 
 
-`KeyProvider.provide(appContext, "Your key alias");`
+_**`KeyProvider.provide(appContext, "Your key alias");`**_
 
 **Different key alias gives you a new key, the same key alias gives you the same key from the android key store**
 
@@ -10,6 +10,6 @@ You can obtain a key provider like this :
 
 After creating a key provider you can encrypt and decrypt contents with it
 
-`myKeyProvider.decrypt(bytes or string)`
+_**`myKeyProvider.decrypt(bytes or string);`**_
 
-`myKeyProvider.encrypt(bytes or string)`
+_**`myKeyProvider.encrypt(bytes or string);`**_
